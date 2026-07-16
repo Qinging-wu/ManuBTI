@@ -66,6 +66,13 @@ Or just double-click `index.html` — pure static, no server needed.
 The bundled `scripts/start.{sh,cmd}` scripts do the same thing plus
 auto-open the demo in your default browser:
 
+> [!IMPORTANT]
+> **Prerequisite for the bundled start scripts:** install **Node.js 14 or
+> newer**, including `npm` and `npx`. On the first run, `npx` downloads
+> `http-server` from the npm registry, so an internet connection and access
+> to the registry are required. If npm is unavailable or blocked by a proxy,
+> double-click `index.html` or use another static server instead.
+
 ```bash
 # macOS / Linux / WSL
 bash scripts/start.sh 8765
@@ -288,6 +295,11 @@ discovers the skill differently:
 > **OpenCode note:** `.opencode/skill/` (singular) is a legacy location and
 > is not discovered as a Skill. Use `.opencode/skills/` (plural).
 
+> [!IMPORTANT]
+> Agent-driven and manual startup through `scripts/start.{sh,cmd}` requires
+> **Node.js 14+ with `npm`/`npx`**. The first run downloads `http-server`
+> from npm and therefore requires network access to the npm registry.
+
 | Framework | How it discovers the skill | What you do |
 |---|---|---|
 | **OpenCode** | Reads `.opencode/skills/<name>/SKILL.md` and Claude-compatible skill paths | Symlink or copy this repo into `.opencode/skills/manubti/`, then say `启动 manubti` |
@@ -363,6 +375,11 @@ same safe workflow.
 
 #### Manual (no agent)
 
+> [!IMPORTANT]
+> The commands below require **Node.js 14+ with `npm`/`npx`**. On first use,
+> `npx` downloads `http-server` from npm. If that download is unavailable,
+> use the `index.html` option shown below.
+
 ```bash
 # macOS / Linux / WSL
 cd manubti
@@ -401,6 +418,11 @@ All frameworks respond to the same keywords:
 - ✅ If the user volunteers a result, look up `desc` verbatim from `data.js` `PERSONALITIES`
 
 ### Cross-platform start
+
+> [!IMPORTANT]
+> Install **Node.js 14+ with `npm`/`npx`** before using these scripts.
+> Their first run downloads `http-server` from npm, so access to the npm
+> registry is required.
 
 ```bash
 # macOS / Linux / WSL
