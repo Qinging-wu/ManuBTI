@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Playwright MCP runtime artefacts (test logs, snapshots)
+.playwright-mcp/
+
+# Build output (if you add a bundler later)
+dist/
+build/
+
+# Agent runtime artefacts (opencode / Claude Code session data)
+.agents/
+.git/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ManuBTI"
+  short_description: "Launch the local cultural-lens quiz"
+  default_prompt: "Use $manubti to launch the local ManuBTI quiz."

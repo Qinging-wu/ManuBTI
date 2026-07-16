@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ManuBTI · 民族文化视角测评</title>
+  <meta name="description" content="ManuBTI — discover which of six ethnic medical traditions' worldview resonates with your soul. A cultural-education quiz, not medical advice." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>ManuBTI</h1>
+      <p id="pageSubtitle">哪一个民族传统的世界观，最契合你的灵魂？</p>
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
+    </header>
+
+    <!-- Today's ManuBTI card (shown after a quiz is taken in this session) -->
+    <div class="today-card" id="todayCard">
+      <div class="today-emoji" id="todayEmoji"></div>
+      <div class="today-info">
+        <div class="today-label">Today's ManuBTI</div>
+        <div class="today-name"  id="todayName"></div>
+        <div class="today-subs"  id="todaySubs"></div>
+      </div>
+      <button class="today-close" aria-label="Dismiss">✕</button>
+    </div>
+
+    <!-- Entry card -->
+    <div class="btti-entry" id="bttiEntry">
+      <div class="btti-icon">🌿</div>
+      <div class="btti-title" id="bttiTitle">发现你的 ManuBTI</div>
+      <div class="btti-sub" id="bttiSub">
+        12 道题 · 3 分钟 · 27 种组合
+      </div>
+    </div>
+
+    <p class="disclaimer" id="disclaimer">
+      本测评始终以 <strong>文化</strong>，而非医学方式提问。Manu 是一项文化教育产品——绝非健康建议。
+    </p>
+  </main>
+
+  <!-- Quiz overlay -->
+  <div class="quiz-overlay" id="quizOverlay">
+    <div class="quiz-panel">
+      <div class="quiz-progress-wrap">
+        <div class="quiz-progress-text" id="quizProgressText">1 / 12</div>
+        <div class="quiz-progress-bar">
+          <div class="quiz-progress-fill" id="quizProgressFill" style="width: 8%"></div>
+        </div>
+      </div>
+      <div class="quiz-content" id="quizContent"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./quiz.js"></script>
+</body>
+</html>

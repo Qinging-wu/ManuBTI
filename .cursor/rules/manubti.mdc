@@ -1,0 +1,101 @@
+---
+description: ManuBTI — local cultural-lens quiz starter. Launch a static HTTP server, hand the URL to the user, and look up results from data.js when the user pastes them back.
+globs:
+alwaysApply: false
+---
+
+# ManuBTI — local starter + result reader
+
+## What ManuBTI is
+
+A 12-question cultural-lens quiz that maps a person onto one of 27 combined
+worldviews, blending perspectives from six Chinese ethnic minority medical
+traditions: **Tibetan (藏医), Mongolian (蒙医), Uyghur (维医), Dai (傣医),
+Miao (苗医), and Zhuang (壮医)**.
+
+Cultural-education product — not a personality test, not medical advice.
+
+## When to activate
+
+Use this rule when the user says any of:
+- "启动 ManuBTI 本地版" / "manubti 本地运行"
+- "run manubti locally" / "start the local ManuBTI"
+- "在本地起个 ManuBTI" / "把 manubti 跑起来"
+- "再做一次 ManuBTI"
+- "manubti"
+
+## What to do
+
+### 1. Launch the local server
+
+```bash
+# macOS / Linux / WSL
+bash scripts/start.sh 8765
+
+# Windows
+cmd /c "scripts\start.cmd 8765"
+```
+
+The script picks a free port (8765–8769), starts `npx http-server`, verifies
+the demo serves `Discover Your ManuBTI`, opens the browser, and prints the
+URL on stdout.
+
+**Fallback** (no shell access):
+```bash
+cd <project-dir>
+npx --yes http-server -p 8765 -c-1 .
+# open http://localhost:8765/
+```
+
+### 2. Hand the URL to the user
+
+```
+🜲  ManuBTI 已起好，浏览器已自动打开。
+
+打开 → http://localhost:<port>/
+
+（如果弹窗没出来，直接点上面的链接。）
+
+点 "🌿 Discover Your ManuBTI" 开始作答。12 题，每题三选一。
+```
+
+### 3. Wait silently
+
+The user clicks through 12 questions in their browser. **Do not** ask them
+to paste anything. The result lives on the page in full.
+
+### 4. If the user pastes a result back (reactive only)
+
+Look up the personality in `data.js` → `PERSONALITIES`. Match on `name` or
+`eng` (case-insensitive substring). If matched, present the `desc` field
+verbatim from `data.js`. If not matched, ask once for exact wording — do not
+invent.
+
+## What NOT to do
+
+- ❌ No browser tool / Playwright / MCP page automation
+- ❌ No DOM scraping
+- ❌ No prompting the user to paste their result
+- ❌ No external API calls
+- ❌ No pre-filling or simulating clicks
+
+## Cleanup
+
+```bash
+# macOS / Linux / WSL
+bash scripts/stop.sh <port>
+
+# Windows
+cmd /c "scripts\stop.cmd <port>"
+```
+
+## Key files
+
+| File | Role |
+|---|---|
+| `data.js` | DIMENSIONS, QUESTIONS, PERSONALITIES — the lookup table |
+| `quiz.js` | In-browser quiz engine (reference only) |
+| `index.html` | Demo page the user sees |
+| `styles.css` | Quiz overlay / result styles |
+| `README.md` | Full project overview |
+| `SOURCE.md` | Creator attribution & license |
