@@ -1,13 +1,13 @@
 # manubti
 
+**English** | [Simplified Chinese](README.zh-CN.md)
+
 An open-source, locally-runnable component for the **ManuBTI** cultural-lens
 quiz — a 12-question self-assessment that maps a person onto one of
 **27 combined worldviews** drawn from the medical traditions of six Chinese
 ethnic minorities (Tibetan, Mongolian, Uyghur, Dai, Miao, Zhuang).
 
 > **Which ethnic tradition's worldview resonates with your soul?**
->
-> 哪一个民族传统的世界观，最契合你的灵魂？
 
 **Manu** is a cultural-education project that explores how the medical
 worldviews of six Chinese ethnic minorities — Tibetan, Mongolian, Uyghur,
@@ -149,14 +149,14 @@ living system of diagnosis, therapy, and philosophy shaped over centuries:
 
 | Tradition | English | Key concept |
 |---|---|---|
-| 🏔️ 藏医 | Tibetan · Sowa Rigpa | Three energies (rlung / tripa / beken), especially rlung wind |
-| 🐎 蒙医 | Mongolian · Mongol Emnelge | Three roots (Hei / Hiri / Badagan), steppe rhythms |
-| 🐫 维医 | Uyghur · Uyghur Tibbi | Four humours & temperaments, Silk Road synthesis |
-| 🌿 傣医 | Dai · Tai Lue Medicine | Four elements (wind / fire / water / earth), tropical rhythms |
-| 🌺 苗医 | Miao · Hmong Medicine | Cold / hot duality, mountain-folk individuality |
-| 🌾 壮医 | Zhuang · Cuengh Medicine | "Three passages & two roads" of qi, blood, sensation |
+| 🏔️ Tibetan | Tibetan · Sowa Rigpa | Three energies (rlung / tripa / beken), especially rlung wind |
+| 🐎 Mongolian | Mongolian · Mongol Emnelge | Three roots (Hei / Hiri / Badagan), steppe rhythms |
+| 🐫 Uyghur | Uyghur · Uyghur Tibbi | Four humours & temperaments, Silk Road synthesis |
+| 🌿 Dai | Dai · Tai Lue Medicine | Four elements (wind / fire / water / earth), tropical rhythms |
+| 🌺 Miao | Miao · Hmong Medicine | Cold / hot duality, mountain-folk individuality |
+| 🌾 Zhuang | Zhuang · Cuengh Medicine | "Three passages & two roads" of qi, blood, sensation |
 
-### 🏔️ 藏医 · Tibetan (Sowa Rigpa)
+### 🏔️ Tibetan (Sowa Rigpa)
 
 One of the world's oldest systematized medical traditions, codified in the
 **Four Tantras** (rGyud bZhi, 8th–12th century). It views health as the
@@ -168,7 +168,7 @@ regulation, herbal compounds, and external treatments (moxibustion, cupping,
 medicinal baths). In ManuBTI, **rlung** is the central metaphor — it
 governs the rhythm dimension as the wind that animates all things.
 
-### 🐎 蒙医 · Mongolian (Mongol Emnelge)
+### 🐎 Mongolian (Mongol Emnelge)
 
 Rooted in nomadic life on the steppe, Mongolian medicine shares a common
 theoretical base with Tibetan Sowa Rigpa — the **three roots** (Hei / Hiri /
@@ -179,7 +179,7 @@ minerals, and animal products. Bone-setting, bloodletting, cupping, and
 moxibustion are signature therapies. In ManuBTI, the Mongolian lens
 represents the **steppe** archetype — vast, rhythmic, self-reliant.
 
-### 🐫 维医 · Uyghur (Uyghur Tibbi)
+### 🐫 Uyghur (Uyghur Tibbi)
 
 A **Silk Road synthesis** that fused Greco-Arabic **Unani** (Ionian)
 medicine — itself heir to Hippocrates and Galen — with Persian, Arabic, and
@@ -190,7 +190,7 @@ formulas, dietary regulation, and cupping (hijama) are central. In ManuBTI,
 the Uyghur lens anchors the **temperature** dimension — the desert's blazing
 heat and the glacier's lucid cold.
 
-### 🌿 傣医 · Dai (Tai Lue Medicine)
+### 🌿 Dai (Tai Lue Medicine)
 
 Shaped by the tropical environment of Xishuangbanna and informed by
 **Theravada Buddhist** medical texts, Dai medicine sees the body through
@@ -201,7 +201,7 @@ therapies include **herbal steam baths**, medicated compresses, and
 elemental-restorative diets. In ManuBTI, the Dai lens brings the **water**
 archetype — fluid, adaptive, nourishing.
 
-### 🌺 苗医 · Miao (Hmong Medicine)
+### 🌺 Miao (Hmong Medicine)
 
 An **oral-tradition system** preserved across mountain migrations over
 millennia, Miao medicine is built on a **cold / hot dualism** that governs
@@ -212,7 +212,7 @@ maintain an extensive herbal pharmacopoeia and are renowned for trauma care,
 bone-setting, and toxicology. In ManuBTI, the Miao lens embodies the
 **lone walker** — independent, observant, at home in the deep mountains.
 
-### 🌾 壮医 · Zhuang (Cuengh Medicine)
+### 🌾 Zhuang (Cuengh Medicine)
 
 Indigenous to the Guangxi region, Zhuang medicine is structured around the
 **"three passages and two roads"** — the qi passage, grain passage, water
@@ -249,7 +249,7 @@ After Q12:
 2. Concatenate the three winning keys → `rhythm-temperature-connection`
 3. Look up that key in `PERSONALITIES` (all 27 keys are defined)
 
-Example: `wind-desertFlame-bridgeBuilder` → **草原之火 · Prairie Fire Wind · 🔥**
+Example: `wind-desertFlame-bridgeBuilder` → **Prairie Fire Wind · 🔥**
 
 ---
 
@@ -258,6 +258,7 @@ Example: `wind-desertFlame-bridgeBuilder` → **草原之火 · Prairie Fire Win
 ```
 manubti/
 ├── README.md          ← you are here
+├── README.zh-CN.md    ← Simplified Chinese documentation
 ├── LICENSE            ← MIT software license
 ├── CONTENT_LICENSE.md ← CC BY 4.0 quiz-content license
 ├── SOURCE.md          ← creator attribution
@@ -302,7 +303,7 @@ discovers the skill differently:
 
 | Framework | How it discovers the skill | What you do |
 |---|---|---|
-| **OpenCode** | Reads `.opencode/skills/<name>/SKILL.md` and Claude-compatible skill paths | Symlink or copy this repo into `.opencode/skills/manubti/`, then say `启动 manubti` |
+| **OpenCode** | Reads `.opencode/skills/<name>/SKILL.md` and Claude-compatible skill paths | Symlink or copy this repo into `.opencode/skills/manubti/`, then say `run manubti locally` |
 | **Claude Code** | Reads `SKILL.md` in `.claude/skills/<name>/` | Symlink or copy this repo into `.claude/skills/manubti/`, then say `manubti` |
 | **Codex / ChatGPT desktop** | Reads `.agents/skills/<name>/SKILL.md`; Codex also reads project `AGENTS.md` | Install under `.agents/skills/manubti/`, or open this repo directly |
 | **Cursor** | Reads `.cursor/skills/<name>/SKILL.md`; this repo also includes a project rule | Install under `.cursor/skills/manubti/`, or open this repo directly |
@@ -330,7 +331,7 @@ mkdir -p /path/to/project/.opencode/skills
 ln -s "$(pwd)" /path/to/project/.opencode/skills/manubti
 ```
 
-Then in OpenCode, say: **`启动 manubti`** or **`manubti 本地运行`**.
+Then in OpenCode, say: **`run manubti locally`**.
 
 #### Claude Code
 
@@ -395,7 +396,6 @@ scripts\start.cmd 8765
 ### Agent trigger keywords
 
 All frameworks respond to the same keywords:
-- **中文**: `启动 ManuBTI 本地版` / `manubti 本地运行` / `在本地起个 ManuBTI` / `把 manubti 跑起来` / `再做一次 ManuBTI`
 - **English**: `run manubti locally` / `start the local ManuBTI`
 - **Short**: `manubti`
 
@@ -453,27 +453,6 @@ The server can also simply be killed with `Ctrl+C` if started manually.
 
 ---
 
-## 给中文用户的简短说明 / Brief note for Chinese-speaking users
-
-如果你只想**自己点一遍**测验（不经过 agent），最快的办法：
-
-```bash
-# 任选一种静态服务器
-cd manubti
-python -m http.server 8000
-# 浏览器打开 http://localhost:8000/
-```
-
-或者直接双击 `index.html`。
-
-测验的 12 道题、3 个维度、27 种结果**全部**在 `data.js` 里。中文题面
-一字未改地来自作者 Qinging_267 的原作，详见 `SOURCE.md`。
-
-如果想让 agent 帮你跑：opencode / Claude Code / Cursor / Codex 等
-主流 agent 框架都已就绪，详见上节"Agent framework compatibility"。
-
----
-
 ## Roadmap
 
 - [x] i18n — English UI + question text (auto-detected from browser, toggleable)
@@ -507,6 +486,3 @@ license, and indicate changes.
 
 > Questions are always posed **culturally, not medically**. Manu is a
 > cultural-education product — never health advice.
->
-> 本测评始终以**文化**，而非医学方式提问。Manu 是一项文化教育产品——
-> 绝非健康建议。
