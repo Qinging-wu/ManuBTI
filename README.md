@@ -1,5 +1,7 @@
 # manubti
 
+<img src="assets/mascot.png" alt="ManuBTI mascot · 曼曼" width="280" align="right" />
+
 **English** | [Simplified Chinese](README.zh-CN.md)
 
 An open-source, locally-runnable component for the **ManuBTI** cultural-lens
