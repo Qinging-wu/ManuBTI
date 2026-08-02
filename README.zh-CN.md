@@ -1,5 +1,7 @@
 # manubti
 
+<img src="assets/mascot.png" alt="ManuBTI mascot · 曼曼" width="280" align="right" />
+
 [English](README.md) | **简体中文**
 
 ManuBTI 是一个开源、可在本地运行的文化视角测验组件。测验包含 12 道
