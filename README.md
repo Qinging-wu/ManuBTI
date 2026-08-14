@@ -20,6 +20,9 @@ ManuBTI is a **cultural lens**, not a personality test, not a medical
 assessment. The 27 results are short literary portraits blending imagery
 from the six traditions.
 
+> ### 🌐 Want the full experience?
+> This repo packages just the quiz. The complete Manu website — Six Lenses flip cards + ManuBTI quiz + an AI cultural-guide chat — is live at **[manu6lenses.win](https://manu6lenses.win)** (free, no sign-up). Source code: **[Qinging-wu/manu-6lenses](https://github.com/Qinging-wu/manu-6lenses)**.
+
 ---
 
 ## What this is

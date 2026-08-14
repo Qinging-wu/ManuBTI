@@ -16,6 +16,9 @@ ManuBTI 是一个开源、可在本地运行的文化视角测验组件。测验
 ManuBTI 是一种**文化视角**，不是人格测验，也不是医学评估。27 种结果均为
 融合六种传统意象的文学画像。
 
+> ### 🌐 想要完整体验？
+> 本仓库只打包了测验部分。完整的 Manu 网站——Six Lenses 翻转卡片 + ManuBTI 测验 + AI 文化导游对话——已上线 **[manu6lenses.win](https://manu6lenses.win)**（免费、无需注册）。源码：**[Qinging-wu/manu-6lenses](https://github.com/Qinging-wu/manu-6lenses)**。
+
 ---
 
 ## 这是什么
